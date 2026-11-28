@@ -4,13 +4,14 @@
 
 
 **Author:** Linh V. H. Le  
-**Informal Exposition (AI-Generated):** [`NOTE.pdf` / `NOTE.md`](NOTE.md)  
+**Typeset Note (PDF):** [`NOTE.pdf`](NOTE.pdf)  
+**Markdown Source:** [`NOTE.md`](NOTE.md)  
 **Lean 4 Problem Statement (<80 lines):** [`HuangJafari/Statement.lean`](HuangJafari/Statement.lean)  
 **Lean 4 Proof:** [`HuangJafari/FlatRectangle.lean`](HuangJafari/FlatRectangle.lean) (`leanprover/lean4:v4.33.1`, Mathlib `v4.33.1`)
 
 ## Overview
 
-> **Author & AI Disclosure:** The author is not a professional mathematician. Both the mathematical proof search and the informal exposition (`NOTE.md`) were developed using AI tools and mechanically verified against the concise formal problem specification in Lean 4 (`Statement.lean`).
+> **Author & AI Disclosure:** The author is not a professional mathematician. Both the mathematical proof search and the exposition (`NOTE.pdf` / `NOTE.md`) were developed using AI tools and mechanically verified against the concise formal problem specification in Lean 4 (`Statement.lean`).
 
 This repository contains a self-contained mathematical proof (`NOTE.md`) and a machine-checked Lean 4 formalization (`HuangJafari/FlatRectangle.lean`) resolving **both parts of Questions 4.13** of I-Chiau Huang and Raheleh Jafari, *"Factorizations in numerical semigroup algebras"*, *Journal of Pure and Applied Algebra* **223**(5) (2019), 2258–2272 (`doi:10.1016/j.jpaa.2018.09.010`, `arXiv:1808.10616`):
 
@@ -37,7 +38,6 @@ lake env leanchecker
 
 ## Methodology
 
-Generated using AI tools (Claude and Gemini) and formally verified by the Lean 4 kernel (`leanchecker`).
 
 ## License
 
