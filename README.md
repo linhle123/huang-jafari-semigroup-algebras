@@ -37,7 +37,7 @@ lake env leanchecker
 
 ## Methodology
 
-The proof and Lean 4 formalization were developed using an AI-assisted mathematical search and verification workflow (Claude Opus and Gemini) directed and verified by the author.
+Generated using AI tools (Claude and Gemini) and formally verified by the Lean 4 kernel (`leanchecker`).
 
 ## License
 

@@ -298,7 +298,7 @@ Theorem A recovers the case $n=2$ ([HJ], lines 884–895) and Theorem 5.1 with C
 ## 8. Formal Verification and Methodology
 
 * **Lean 4 formalization (`HuangJafari/FlatRectangle.lean`):** The non-singularity theorem (`HuangJafari.huang_jafari_flat_rectangle_nonsingular`, resolving **Q2** over $\mathbb{Q}_{\ge 0}$) is formally verified in Lean `v4.33.1` against Mathlib with zero `sorry` declarations and standard foundational axioms only (`propext`, `Classical.choice`, `Quot.sound`). Together with [HJ, Theorem 4.9] (as well as the self-contained tower proof in §6.3), this also yields **Q1**.
-* **Methodology disclosure:** The cyclic Hajós proof strategy, independent exact-arithmetic cross-checks, and Lean 4 formalization were developed using an AI-assisted mathematical discovery workflow (Claude Opus and Gemini) orchestrated and verified by the author.
+* **Methodology disclosure:** The mathematical proof search, informal exposition, exact-arithmetic cross-checks, and Lean 4 formalization were generated using AI tools (Claude and Gemini) and mechanically verified by the Lean 4 kernel (`leanchecker`).
 
 ---
 
