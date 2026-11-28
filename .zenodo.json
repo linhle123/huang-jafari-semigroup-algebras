@@ -4,7 +4,7 @@
   "description": "Self-contained mathematical proof and Lean 4.33.1 (Mathlib) formalization resolving Questions 4.13 (Q1 and Q2) of I-Chiau Huang and Raheleh Jafari, 'Factorizations in numerical semigroup algebras', Journal of Pure and Applied Algebra 223(5) (2019), 2258-2272 (arXiv:1808.10616).",
   "creators": [
     {
-      "name": "Le, Vo Hong Linh"
+      "name": "Le, Linh V. H."
     }
   ],
   "license": "Apache-2.0",

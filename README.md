@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614510.svg)](https://doi.org/10.5281/zenodo.24614510)
 
 
-**Author:** Vo Hong Linh Le  
+**Author:** Linh V. H. Le  
 **Paper & Human Proof:** [`NOTE.md`](NOTE.md)  
 **Lean 4 Problem Statement (<80 lines):** [`HuangJafari/Statement.lean`](HuangJafari/Statement.lean)  
 **Lean 4 Proof:** [`HuangJafari/FlatRectangle.lean`](HuangJafari/FlatRectangle.lean) (`leanprover/lean4:v4.33.1`, Mathlib `v4.33.1`)

@@ -1,6 +1,6 @@
 # On Flat Rectangular Numerical Semigroup Algebras
 
-**Author:** Vo Hong Linh Le  
+**Author:** Linh V. H. Le  
 **Date:** November 2026  
 **MSC 2020:** 13H10, 20M14, 13B40, 20K01
 
