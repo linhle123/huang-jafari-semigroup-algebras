@@ -1,0 +1,16 @@
+name = "huang_jafari"
+keywords = ["math"]
+defaultTargets = ["HuangJafari"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "HuangJafari"
