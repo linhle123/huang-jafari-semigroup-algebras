@@ -4,9 +4,8 @@
 **Date:** November 2026  
 **MSC 2020:** 13H10, 20M14, 13B40, 20K01
 
-> **Author & AI Disclosure:** The author is not a professional mathematician. Both the mathematical proof search and the informal exposition (`NOTE.md`) were developed using AI tools and mechanically verified against the concise formal problem specification in Lean 4 (`Statement.lean`).
 
-**Abstract.** We give an affirmative answer to both parts of Questions 4.13 of I.-C. Huang and R. Jafari (*J. Pure Appl. Algebra* **223**(5) (2019), 2258–2272; `arXiv:1808.10616`), for arbitrary numbers $n \ge 0$ of minimal monomials and over an arbitrary coefficient field $\kappa$. Using a relative cyclic Hajós character argument on the Apéry box $\operatorname{Box}(\beta) \xrightarrow{\sim} \mathbb{Z}/d\mathbb{Z}$, we show that up to simultaneous row and column permutation the matrix $B = \log_{\mathbf{Y}}\mathbf{Z}$ is lower triangular with diagonal $(\beta_{\sigma(1)}, \dots, \beta_{\sigma(n)})$. Consequently $\det(\log_{\mathbf{Y}}\mathbf{Z}) = \prod_{i=1}^n \beta_i = [G(S'):G(S)] \ge 1$, every flat rectangular numerical semigroup algebra $R'/R$ has a non-singular rectangle (**Question 2 = Yes**), and $R'/R$ is a complete intersection (**Question 1 = Yes**). Question 2 is formally verified in Lean 4 (`HuangJafari/Statement.lean` & `HuangJafari/FlatRectangle.lean`).
+**Abstract.** We give an affirmative answer to both parts of Questions 4.13 of I.-C. Huang and R. Jafari (*J. Pure Appl. Algebra* **223**(5) (2019), 2258–2272; `arXiv:1808.10616`), for arbitrary numbers $n \ge 0$ of minimal monomials and over an arbitrary coefficient field $\kappa$. Using a relative cyclic Hajós character argument on the Apéry box $\operatorname{Box}(\beta) \xrightarrow{\sim} \mathbb{Z}/d\mathbb{Z}$, we show that up to simultaneous row and column permutation the matrix $B = \log_{\mathbf{Y}}\mathbf{Z}$ is lower triangular with diagonal $(\beta_{\sigma(1)}, \dots, \beta_{\sigma(n)})$. Consequently $\det(\log_{\mathbf{Y}}\mathbf{Z}) = \prod_{i=1}^n \beta_i = [G(S'):G(S)] \ge 1$, every flat rectangular numerical semigroup algebra $R'/R$ has a non-singular rectangle (**Question 2 = Yes**), and $R'/R$ is a complete intersection (**Question 1 = Yes**).
 
 ---
 
@@ -295,24 +294,10 @@ Theorem A recovers the case $n=2$ ([HJ], lines 884–895) and Theorem 5.1 with C
 
 ---
 
-## 8. Formal Verification and Methodology
+## Verification Note
 
-* **Lean 4 formalization (`HuangJafari/FlatRectangle.lean`):** The non-singularity theorem (`HuangJafari.huang_jafari_flat_rectangle_nonsingular`, resolving **Q2** over $\mathbb{Q}_{\ge 0}$) is formally verified in Lean `v4.33.1` against Mathlib with zero `sorry` declarations and standard foundational axioms only (`propext`, `Classical.choice`, `Quot.sound`). Together with [HJ, Theorem 4.9] (as well as the self-contained tower proof in §6.3), this also yields **Q1**.
-* **Methodology disclosure:** The mathematical proof search, informal exposition, exact-arithmetic cross-checks, and Lean 4 formalization were developed using AI tools and mechanically verified by the Lean 4 kernel (`leanchecker`).
+Question 2 (triangularity and determinant of $\log_{\mathbf{Y}}\mathbf{Z}$) is formally verified in Lean 4 (`v4.33.1`).
 
----
-
-## Appendix A. Proof of [HJ], Lemma 3.1 (flatness criterion)
-
-**Lemma A.** In the normalised setting, $R'/R$ is flat if and only if every $x\in S'$ has exactly one representation. In that case $\{\mathbf u^w:w\in\operatorname{Ap}\}$ is an $R$-basis of $R'$.
-
-*Proof.* ($\Leftarrow$) $\operatorname{Ap}$ is finite (Lemma 2(b)), and the map $S\times\operatorname{Ap}\to S'$, $(t,w)\mapsto t+w$, is onto by Lemma 2(b) and one-to-one by uniqueness. The computation of Step 1 in §6.3, with $\operatorname{Ap}$ in place of $\varepsilon(\operatorname{Box})$, shows that $\{\mathbf u^w:w\in\operatorname{Ap}\}$ is an $R$-basis of $R'$. Free modules are flat.
-
-($\Rightarrow$) Suppose $R'/R$ is flat, and let $x=t_1+w_1=t_2+w_2$ be two different representations. If $t_1=t_2$ then $w_1=w_2$, so $t_1\ne t_2$; say $t_1<t_2$. In $R'$ we have the $R$-linear relation $\mathbf u^{t_1}\cdot\mathbf u^{w_1}-\mathbf u^{t_2}\cdot\mathbf u^{w_2}=0$. By the equational criterion of flatness [M, Theorem 7.6] there are $y_1,\dots,y_N\in R'$ and $b_{ij}\in R$ ($i=1,2$; $1\le j\le N$) with
-$$\mathbf u^{w_i}=\sum_jb_{ij}y_j\quad(i=1,2),\qquad\mathbf u^{t_1}b_{1j}-\mathbf u^{t_2}b_{2j}=0\quad(1\le j\le N).$$
-If $b_{1j}$ had a nonzero constant term, then $\mathbf u^{t_1}b_{1j}$ would have a nonzero coefficient at $\mathbf u^{t_1}$, while every coefficient of $\mathbf u^{t_2}b_{2j}$ below $\mathbf u^{t_2}$ is $0$. So every $b_{1j}$ lies in $\mathfrak m_R$, that is, $b_{1j}=\sum_{s\in S\setminus\{0\}}c_{j,s}\mathbf u^s$. The coefficient of $\mathbf u^{w_1}$ in $\sum_jb_{1j}y_j$ is a sum of terms $c_{j,s}\cdot(\text{coefficient of }\mathbf u^y\text{ in }y_j)$ with $s+y=w_1$, $s\in S\setminus\{0\}$, $y\in S'$. There are no such terms, because $w_1$ is Apéry. So this coefficient is $0$, whereas the coefficient of $\mathbf u^{w_1}$ in $\mathbf u^{w_1}$ is $1$, a contradiction. $\square$
-
----
 
 ## References
 

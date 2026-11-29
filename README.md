@@ -11,7 +11,6 @@
 
 ## Overview
 
-> **Author & AI Disclosure:** The author is not a professional mathematician. Both the mathematical proof search and the exposition (`NOTE.pdf` / `NOTE.md`) were developed using AI tools and mechanically verified against the concise formal problem specification in Lean 4 (`Statement.lean`).
 
 This repository contains a self-contained mathematical proof (`NOTE.md`) and a machine-checked Lean 4 formalization (`HuangJafari/FlatRectangle.lean`) resolving **both parts of Questions 4.13** of I-Chiau Huang and Raheleh Jafari, *"Factorizations in numerical semigroup algebras"*, *Journal of Pure and Applied Algebra* **223**(5) (2019), 2258–2272 (`doi:10.1016/j.jpaa.2018.09.010`, `arXiv:1808.10616`):
 
@@ -35,8 +34,6 @@ lake env leanchecker
 ```
 
 `lake build` compiles `HuangJafari/FlatRectangle.lean` with zero `sorry`s and executes `#print axioms HuangJafari.huang_jafari_flat_rectangle_nonsingular`, confirming dependence solely on Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
-
-## Methodology
 
 
 ## License
